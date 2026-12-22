@@ -1,0 +1,330 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Battambang:wght@400;700&family=Playfair+Display:wght@400;500;600&display=swap');
+
+/* GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f8f2e8;
+    color: #806039;
+    font-family: 'Battambang', serif;
+    text-align: center;
+}
+
+/* HERO BACKGROUND */
+
+.hero {
+    min-height: 100vh;
+    padding: 70px 20px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    border: 8px double #c5a66e;
+    margin: 12px;
+
+    background-image:
+        linear-gradient(
+            rgba(30, 20, 10, 0.35),
+            rgba(30, 20, 10, 0.35)
+        ),
+        url("/images/background.jpg");
+
+    background-size: cover;
+    background-position: center 15%;
+    background-repeat: no-repeat;
+
+    color: #fffaf0;
+}
+
+/* DECORATION */
+
+.ornament {
+    font-size: 55px;
+    color: #e8c987;
+}
+
+.subtitle {
+    letter-spacing: 4px;
+    font-size: 12px;
+    margin: 20px;
+    color: #f1d59d;
+}
+
+/* NAMES */
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 8vw, 65px);
+    font-weight: 500;
+    color: #fffaf0;
+    text-shadow: 1px 2px 5px #00000055;
+}
+
+.and {
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    margin: 10px;
+    color: #e8c987;
+}
+
+.line {
+    width: 100px;
+    height: 1px;
+    background: #e8c987;
+    margin: 30px;
+}
+
+.khmer {
+    font-size: 15px;
+    margin: 15px;
+    color: #fffaf0;
+    line-height: 2;
+    text-shadow: 1px 2px 5px #00000055;
+}
+
+.hero h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    margin-top: 25px;
+    color: #fffaf0;
+}
+
+.english {
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin: 12px;
+    color: #fffaf0;
+}
+
+/* BUTTON */
+
+button {
+    margin-top: 35px;
+    padding: 14px 35px;
+    border: 1px solid #e8c987;
+    background: #a17c45;
+    color: white;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-family: inherit;
+}
+
+button:hover {
+    background: #c5a66e;
+    transform: translateY(-3px);
+}
+
+/* DETAILS */
+
+.details {
+    padding: 70px 20px;
+    display: none;
+}
+
+.details h2 {
+    margin: 25px;
+    font-family: 'Playfair Display', serif;
+}
+
+/* COUPLE */
+
+.couple {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin: 40px 0;
+    flex-wrap: wrap;
+}
+
+.couple h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+}
+
+/* COUNTDOWN */
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 40px 0;
+}
+
+.countdown div {
+    border: 1px solid #c5a66e;
+    padding: 15px;
+    min-width: 75px;
+    background: #fffaf0;
+}
+
+.countdown strong,
+.countdown small {
+    display: block;
+}
+
+.countdown strong {
+    font-size: 25px;
+}
+
+/* FOOTER */
+
+footer {
+    margin-top: 70px;
+    padding: 35px 10px;
+    border-top: 1px solid #c5a66e;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 480px) {
+
+    
+.hero {
+    min-height: 100vh;
+    padding: 70px 20px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    border: 8px double #c5a66e;
+    margin: 12px;
+
+    background-image:
+        linear-gradient(
+            rgba(30, 20, 10, 0.30),
+            rgba(30, 20, 10, 0.30)
+        ),
+        url("/images/background.jpg");
+
+    background-size: contain;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-color: #d8d5d0;
+
+    color: #fffaf0;
+}
+
+.hero h1 {
+    color: #fffaf0;
+    text-shadow: 1px 2px 5px #00000055;
+}}
+
+
+/* WEDDING LOCATION */
+
+.location {
+    padding: 70px 20px;
+    margin-top: 60px;
+    background: #fffaf0;
+    border-top: 1px solid #c5a66e;
+    border-bottom: 1px solid #c5a66e;
+}
+
+.location h2 {
+    font-family: 'Playfair Display', serif;
+    color: #a17c45;
+    font-size: 35px;
+}
+
+.map-frame {
+    max-width: 850px;
+    height: 300px;
+    margin: 35px auto;
+    padding: 8px;
+    border: 3px double #c5a66e;
+    background: white;
+}
+
+.map-placeholder {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: #f1e8d8;
+}
+
+.map-placeholder span {
+    font-size: 40px;
+}
+
+.map-placeholder h3 {
+    font-family: 'Playfair Display', serif;
+    margin: 10px;
+}
+
+.map-button {
+    display: inline-block;
+    padding: 14px 35px;
+    margin: 20px;
+    background: #a17c45;
+    color: white;
+    text-decoration: none;
+    letter-spacing: 2px;
+    font-size: 12px;
+    border: 1px solid #c5a66e;
+    transition: 0.3s;
+}
+
+.map-button:hover {
+    background: #806039;
+    transform: translateY(-3px);
+}
+
+@media (max-width: 480px) {
+    .map-frame {
+        height: 250px;
+    }
+
+    .location h2 {
+        font-size: 28px;
+    }
+}
+
+/* LOCATION TEXT COLORS */
+
+.location {
+    color: #806039;
+}
+
+.location h2 {
+    color: #806039;
+}
+
+.location .subtitle {
+    color: #806039;
+}
+
+.location .khmer {
+    color: #806039;
+    text-shadow: none;
+}
+
+.location .english {
+    color: #806039;
+}
+
+.location .map-placeholder h3 {
+    color: #806039;
+}
+
+.location .map-placeholder p {
+    color: #806039;
+}
